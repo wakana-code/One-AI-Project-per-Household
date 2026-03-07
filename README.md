@@ -172,3 +172,13 @@ Remember family birthdays and suggest topics or plans to other family members.
 Each family develops a completely unique AI, creating a sense of having their very own AI.
 
 **Tenth:** Unlike the “brilliant colleague” or “knowledgeable friend” branding pursued by OpenAI or Anthropic, we position ours as a “kind and cherished family member.”
+
+## ###Concerns about being overtaken by existing companies🦈:
+Regarding the concern that existing companies might quickly catch up since they possess the same technology, I believe this is unlikely.
+### Reason 1: 
+**The first-mover advantage is enormous.** Once a family starts using AI, human psychology dictates that they rarely consider switching even if better-performing or cheaper models emerge later, due to accumulated memories and the relationship built with the AI. By being the first to release a model and achieve widespread adoption, switching becomes unlikely, yielding enormous first-mover advantages.
+
+### Reason 2:
+ OpenAI and Anthropic have already positioned themselves as branding themselves as excellent colleagues or knowledgeable friends. This branding **does not align with the role of an imperfect family member.** They are aiming for AI as a tool that competes on performance, so abruptly pivoting to an imperfect family member role might feel a bit awkward.
+
+### Therefore, I believe the risk of being followed and losing profits is low if you release the model first.
