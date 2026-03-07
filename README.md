@@ -2,7 +2,9 @@
 ### For details, please see ISSUES.🙏
 ## If you want a quick answer, you can also ask questions via this notebooklm link!👇
 https://notebooklm.google.com/notebook/4dcf92b0-e5a1-483a-8e5a-b1edea20e80e?authuser=1
-
+## If you'd like to see an actual implementation of a very simple mechanism, please follow the link to the following ISSUE:
+https://github.com/wakana-code/One-AI-Project-per-Household/issues/2 👈**please click thislink**
+(Currently in progress)
 ### Competing head-to-head with massive existing models requires enormous funding, and even if performance is superior, users aren't very eager to switch. This is a proposal to differentiate by emphasizing strengths in a different direction from other AI systems.
 ## **###Background of this proposal💡:**
 ### **problems(market):**
