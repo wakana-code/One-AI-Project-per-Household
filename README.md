@@ -188,3 +188,9 @@ Regarding the concern that existing companies might quickly catch up since they 
  OpenAI and Anthropic have already positioned themselves as branding themselves as excellent colleagues or knowledgeable friends. This branding **does not align with the role of an imperfect family member.** They are aiming for AI as a tool that competes on performance, so abruptly pivoting to an imperfect family member role might feel a bit awkward.
 
 ### Therefore, I believe the risk of being followed and losing profits is low if you release the model first.
+
+## For details on “Will It Actually Catch On?”, click the link below:
+https://github.com/wakana-code/One-AI-Project-per-Household/issues/1#issuecomment-4015279245
+
+## For a rough idea of projected revenue, click the link below:
+https://github.com/wakana-code/One-AI-Project-per-Household/issues/1#issuecomment-4015331363
